@@ -2,7 +2,7 @@
 # ghcr.io/makis4n/resume-tools-ats; for development, run `uv run ats-serve` instead.
 # Base images are pinned by digest, with the tag alongside for reading.
 
-FROM ghcr.io/astral-sh/uv:0.12.21@sha256:a7aed3216253ee804de3e2d8afa5073baa1a177335345d43845cd4165e43b711 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f AS uv
 
 FROM python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f AS build
 COPY --from=uv /uv /usr/local/bin/uv
